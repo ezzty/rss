@@ -1,5 +1,14 @@
 [
   {
+    "id": "5382d71be28e",
+    "title": "烤上全羊过冬至",
+    "link": "https://tumutanzi.com/archives/17673/",
+    "description": "寒冷冬至，邀上好友，烤羊半只，让这友情和美食温暖心灵，暖意长留。\n年初我们就组织了一次烤羊聚餐，大家记忆犹新。年末了，朋友们建议说再搞一次，我也觉得平淡的生活总要做点值得回忆的事情，于是就有了这冬至烤羊小聚。",
+    "feed": "土木坛子",
+    "pubDate": "Thu, 24 Dec 2026 00:00:00 +0800",
+    "fetched_at": "2026-12-25T08:00:29.073390"
+  },
+  {
     "id": "6fa43cd64218",
     "title": "马斯克为什么要给美国小孩赠送股票？",
     "link": "https://tumutanzi.com/archives/17672/",
@@ -16,6 +25,15 @@
     "feed": "偶然时刻",
     "pubDate": "Tue, 22 Dec 2026 00:00:00 GMT",
     "fetched_at": "2026-12-23T08:00:25.937730"
+  },
+  {
+    "id": "e5525e7c5179",
+    "title": "第三周刊_No.70｜2026年度总结：得到和失去是同一件事情",
+    "link": "https://joeytoday.com/blog/2026/weekly-70/",
+    "description": "一年又一年，希望我们还在彼此身边。",
+    "feed": "偶然时刻",
+    "pubDate": "Tue, 22 Dec 2026 00:00:00 GMT",
+    "fetched_at": "2026-12-25T08:00:25.380256"
   },
   {
     "id": "2bfe3163e3d5",
@@ -549,6 +567,15 @@
     "fetched_at": "2026-11-18T08:01:05.984560"
   },
   {
+    "id": "be0fce5e89c4",
+    "title": "第三周刊_No.69｜这是没有写日记的一个月，所以我在干嘛？",
+    "link": "https://joeytoday.com/blog/2026/weekly-69/",
+    "description": "爱、相处、希望、烦恼，时间不在乎一切，这些它不在乎的，让我拥有了时间。",
+    "feed": "偶然时刻",
+    "pubDate": "Thu, 05 Nov 2026 00:00:00 GMT",
+    "fetched_at": "2026-12-25T08:00:25.380297"
+  },
+  {
     "id": "9a8a5c270a8c",
     "title": "向云端｜西南自驾12 - 青岩",
     "link": "https://blog.ops-coffee.com/r/2026-southwest-road-trip-12-qingyan.html",
@@ -765,6 +792,15 @@
     "fetched_at": "2026-10-16T08:01:02.632964"
   },
   {
+    "id": "e79f6015487a",
+    "title": "第三周刊_No.68｜思想验证区域2：选择塑造世界，你相信什么，就会构建什么",
+    "link": "https://joeytoday.com/blog/2026/weekly-68/",
+    "description": "韩综思想验证区域2（社区2）第5-6集的观后感，堪称综艺历史留名的一集，选择塑造世界。",
+    "feed": "偶然时刻",
+    "pubDate": "Thu, 15 Oct 2026 00:00:00 GMT",
+    "fetched_at": "2026-12-25T08:00:25.380314"
+  },
+  {
     "id": "50989ab47d5a",
     "title": "灰色博物馆",
     "link": "https://liuqingwushui.top/archives/203/",
@@ -862,41 +898,5 @@
     "feed": "流情",
     "pubDate": "Mon, 05 Oct 2026 19:10:44 +0800",
     "fetched_at": "2026-10-06T08:01:44.151916"
-  },
-  {
-    "id": "fef4c32593bc",
-    "title": "人到中年开始明白的一些事",
-    "link": "https://tumutanzi.com/archives/17644",
-    "description": "常言道：四十而不惑。我觉得中年的我依然还有很多疑惑，但倒也开始明白一些事。人到中年以后，对很多事情的看法确实会 […]",
-    "feed": "土木坛子",
-    "pubDate": "Mon, 05 Oct 2026 16:00:49 +0000",
-    "fetched_at": "2026-10-07T08:01:45.410171"
-  },
-  {
-    "id": "b4ff1962b12b",
-    "title": "以棋娱乐",
-    "link": "https://www.ixiqin.com/2026/10/05/entertainment-through-chess/",
-    "description": "作为一个工作狂，我的时间大部分被计算机所占据，但难免有休息的时候。近来，我和太太选择了以棋娱乐，消磨时间。 而 […]",
-    "feed": "白宦成",
-    "pubDate": "Mon, 05 Oct 2026 14:50:30 +0000",
-    "fetched_at": "2026-10-06T08:01:45.681431"
-  },
-  {
-    "id": "fe2f477aabb3",
-    "title": "Near By Guru: 找到你身边的开源上师",
-    "link": "https://www.ixiqin.com/2026/10/04/near-by-guru-find-an-open-source-guru-by-your-side/",
-    "description": "在上一篇《开源，可能是新手软件工程师的唯一的路了，所以我做了 GoodFirstIssue.org》中，我介绍 […]",
-    "feed": "白宦成",
-    "pubDate": "Sun, 04 Oct 2026 12:55:21 +0000",
-    "fetched_at": "2026-10-05T08:02:16.135500"
-  },
-  {
-    "id": "459bf9699908",
-    "title": "开源，可能是新手软件工程师的唯一的路了，所以我做了 GoodFirstIssue.org",
-    "link": "https://www.ixiqin.com/2026/10/04/open-source-may-be-the-only-path-for-novice-software/",
-    "description": "TL;DRAI 能写代码之后，企业更想招一个熟手配上 AI，而不是一个新手。新手要被看见，开源是唯一的一条不用 […]",
-    "feed": "白宦成",
-    "pubDate": "Sun, 04 Oct 2026 09:48:38 +0000",
-    "fetched_at": "2026-10-05T08:02:16.135554"
   }
 ]
