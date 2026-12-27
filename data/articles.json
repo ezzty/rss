@@ -1,5 +1,32 @@
 [
   {
+    "id": "bee09af40921",
+    "title": "Attention is all you need 新解",
+    "link": "https://www.ixiqin.com/2026/12/26/attention-is-all-you-need/",
+    "description": "前几天，跟我合租了六年 SetApp 的朋友问我：‘这玩意儿还有续费的必要吗？’作为一个 Token 近乎自由 […]",
+    "feed": "白宦成",
+    "pubDate": "Sat, 26 Dec 2026 08:00:53 +0000",
+    "fetched_at": "2026-12-27T08:00:34.792814"
+  },
+  {
+    "id": "65c50b96cf24",
+    "title": "纪伊半岛南部行 02",
+    "link": "https://blog.pursuitus.com/journey-to-the-southern-part-of-the-kii-peninsula-part-2.html",
+    "description": "次日早晨梦见工作惊醒，头晕晕的。仍然在面包店买了早饭，但今天的海景就没有昨天好看，天气有点阴。 这里据说有个景点叫崎之汤，是露天温泉，就在海边岩石上，可以一边泡一边看太平洋。有1300多年历史，是日本最古老的温泉之一，《日本书纪》《万叶集》里都有记载，我们瞪大眼睛仔细看了看，真是草率的景点啊！ 7点50分坐上快速巴士，本以为人多到挤不上车，结果一直到田边，车上都只有我们四个人。田边上来一群很吵的台",
+    "feed": "Ouroboros",
+    "pubDate": "Sat, 26 Dec 2026 02:15:42 +0000",
+    "fetched_at": "2026-12-27T08:00:26.783398"
+  },
+  {
+    "id": "2cab748bed97",
+    "title": "土木坛子47876条博客评论用户画像分析",
+    "link": "https://tumutanzi.com/archives/17675/",
+    "description": "\n土木坛子的第一篇博文到现在已经20年了，这些年，朋友们在我的博客网站上和我进行了大量的分享交流——有些人甚至以为本网站是论坛，感谢你们的陪伴！\n我现在利用人工智能的数据处理分析能力，基于原WordPress导出来的MySQL历史评论数据库：2010—2026年，从以下几个角度分析本博客的读者群体，看能否发现一些有趣的事情：",
+    "feed": "土木坛子",
+    "pubDate": "Sat, 26 Dec 2026 00:00:00 +0800",
+    "fetched_at": "2026-12-27T08:00:29.374397"
+  },
+  {
     "id": "45aae562f43b",
     "title": "不同券商的分红预扣税率不太一样",
     "link": "https://tumutanzi.com/archives/17674/",
@@ -871,32 +898,5 @@
     "feed": "白宦成",
     "pubDate": "Fri, 09 Oct 2026 02:32:06 +0000",
     "fetched_at": "2026-10-10T08:01:25.450409"
-  },
-  {
-    "id": "c2a2399b6822",
-    "title": "OneKey Pro 2： 再次进化的旗舰硬件钱包",
-    "link": "https://song.al/onekeypro2",
-    "description": "",
-    "feed": "Simon's Blog",
-    "pubDate": "Thu, 08 Oct 2026 08:33:07 +0000",
-    "fetched_at": "2026-10-09T08:01:31.483518"
-  },
-  {
-    "id": "81a8d8f4b559",
-    "title": "幾個震撼的消息",
-    "link": "https://xpipix.com/6081.html",
-    "description": "接近一個月沒有更新了。這段時間每一天都很忙碌，同時也陸續收到幾個頗為震撼的消息。 1.舊公司的前同事宣布「回鍋 […]",
-    "feed": "皮皮",
-    "pubDate": "Wed, 07 Oct 2026 12:37:56 +0000",
-    "fetched_at": "2026-10-08T08:01:54.190528"
-  },
-  {
-    "id": "9bcbfe39697c",
-    "title": "写了一个嵌入式 Mock 工具",
-    "link": "https://lynan.cn/embedded-mock-tools/",
-    "description": "最近写了一个小工具：embedded-mock-tools，很直接地说，100% 由 AI 完成的 Coding 工作，我只是不断地告诉它我要实现什么需求，从结果来看，它对我的需求实现得很好。\n\n  \n  LynanBreeze/embedded-mock-tools: An embedded network request interception and mock panel prototyp",
-    "feed": "Lynan",
-    "pubDate": "7 月 15 日，2026",
-    "fetched_at": "2026-10-07T08:01:54.796612"
   }
 ]
