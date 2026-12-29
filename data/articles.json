@@ -1,5 +1,23 @@
 [
   {
+    "id": "49e1677d8da0",
+    "title": "写在 2026 年的最后几天",
+    "link": "https://blog.pursuitus.com/written-in-the-last-few-days-of-2026.html",
+    "description": "这不是我的年终总结，是输入Prompt让GPT写给我的一封信，我自己调教的AI，还是很知道怎么戳中我的。过去这一年，也许AI真的比周围的朋友更了解我，再傻的问题，好像发给AI也不会觉得会怎么样，它总会认真的回应。不知道未来的世界会变成什么，我们与AI的关系会怎么样，也许在很多科幻故事中已经演绎过，但我们总要亲身去经历。 亲爱的 L： 今年，你给自己买了一个家。 我想了很久，还是决定从这里写起。因为",
+    "feed": "Ouroboros",
+    "pubDate": "Mon, 28 Dec 2026 14:57:32 +0000",
+    "fetched_at": "2026-12-29T08:00:27.263743"
+  },
+  {
+    "id": "4fe92e83d457",
+    "title": "金竹嶂爬山徒步记",
+    "link": "https://tumutanzi.com/archives/17676/",
+    "description": "\n金竹嶂最高峰，站在山顶上的人：山高人为峰。\n清远最大的特色就是很多山山水水，一直想去英德的金竹嶂这个山区徒步，却因各种原因未能成行。终于在昨天，天时地利人和齐齐具备，于是邀上朋友们去金竹嶂徒步爬山。",
+    "feed": "土木坛子",
+    "pubDate": "Mon, 28 Dec 2026 00:00:00 +0800",
+    "fetched_at": "2026-12-29T08:00:29.388186"
+  },
+  {
     "id": "bee09af40921",
     "title": "Attention is all you need 新解",
     "link": "https://www.ixiqin.com/2026/12/26/attention-is-all-you-need/",
@@ -880,23 +898,5 @@
     "feed": "流情",
     "pubDate": "Tue, 13 Oct 2026 19:47:41 +0800",
     "fetched_at": "2026-10-14T08:02:52.916253"
-  },
-  {
-    "id": "c2dd951b673b",
-    "title": "关于休假",
-    "link": "https://chidd.net/2026/10/12/xiu-jia-2.html",
-    "description": "今年国庆假期没有外出旅行，几乎整个假期都在家里蹲。 原因总结起来有这么几个： 1.年龄大了，心态变了。年轻时喜...",
-    "feed": "伪医生律师的博客",
-    "pubDate": "Mon, 12 Oct 2026 03:35:57 +0000",
-    "fetched_at": "2026-10-13T08:01:33.315639"
-  },
-  {
-    "id": "cfbab71839f6",
-    "title": "我把 Apple Watch 半退役了：Google Fitbit Air 可能是最适合 AI 用户的可穿戴设备",
-    "link": "https://www.ixiqin.com/2026/10/09/use-google-fitbit-air/",
-    "description": "我把 Apple Watch 半退役了，身体记录的主力换成了 Fitbit Air。 什么是 Google F […]",
-    "feed": "白宦成",
-    "pubDate": "Fri, 09 Oct 2026 02:32:06 +0000",
-    "fetched_at": "2026-10-10T08:01:25.450409"
   }
 ]
