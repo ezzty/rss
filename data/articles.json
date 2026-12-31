@@ -1,5 +1,32 @@
 [
   {
+    "id": "8818951eb5c4",
+    "title": "總結2026",
+    "link": "https://xpipix.com/6122.html",
+    "description": "每年在年底會做一次年度回顧，今年是自我成長的一年。 總結 工作 在年初時放棄做了兩年的工作，輾轉至年中才堅定離 […]",
+    "feed": "皮皮",
+    "pubDate": "Wed, 30 Dec 2026 15:53:48 +0000",
+    "fetched_at": "2026-12-31T08:01:12.582143"
+  },
+  {
+    "id": "113731c54525",
+    "title": "博客装修日记-更换主题和重写热力图",
+    "link": "https://blog.pursuitus.com/blog-decoration-diary-ii.html",
+    "description": "俗话说，公欲写博客，必须先装修。这不游记还没写完，博客装修又搞了一波。 翻了一下去年的《博客装修日记-地图与热力图更新》，发现去年12月我在折腾热力图，今…",
+    "feed": "Ouroboros",
+    "pubDate": "Wed, 30 Dec 2026 14:51:28 +0000",
+    "fetched_at": "2026-12-31T08:00:29.238931"
+  },
+  {
+    "id": "faffd124185b",
+    "title": "再见，2026年",
+    "link": "https://chidd.net/2026/12/30/bye-2026.html",
+    "description": "这一年终于快结束了。 2026，对我而言，并不是人生中最重要的一年，但绝对是最难熬的一年。 年初，在一次野外活...",
+    "feed": "伪医生律师的博客",
+    "pubDate": "Wed, 30 Dec 2026 01:57:46 +0000",
+    "fetched_at": "2026-12-31T08:00:35.373626"
+  },
+  {
     "id": "03662997a9b7",
     "title": "2027年计划",
     "link": "https://blog.pursuitus.com/plan-of-2027.html",
@@ -871,32 +898,5 @@
     "feed": "偶然时刻",
     "pubDate": "Thu, 15 Oct 2026 00:00:00 GMT",
     "fetched_at": "2026-10-16T08:01:02.632964"
-  },
-  {
-    "id": "e79f6015487a",
-    "title": "第三周刊_No.68｜思想验证区域2：选择塑造世界，你相信什么，就会构建什么",
-    "link": "https://joeytoday.com/blog/2026/weekly-68/",
-    "description": "韩综思想验证区域2（社区2）第5-6集的观后感，堪称综艺历史留名的一集，选择塑造世界。",
-    "feed": "偶然时刻",
-    "pubDate": "Thu, 15 Oct 2026 00:00:00 GMT",
-    "fetched_at": "2026-12-25T08:00:25.380314"
-  },
-  {
-    "id": "50989ab47d5a",
-    "title": "灰色博物馆",
-    "link": "https://liuqingwushui.top/archives/203/",
-    "description": "灰色博物馆位于成都春熙路，以独特视角展现抑郁症、焦虑症等精神疾病患者的灰色内心世界。展区虽小但布置用心，参观后令人心情沉重。文章借此呼吁，在物质富足的今天，人们更应关注心理与精神健康。",
-    "feed": "流情",
-    "pubDate": "Wed, 14 Oct 2026 14:56:23 +0800",
-    "fetched_at": "2026-10-15T08:01:57.944002"
-  },
-  {
-    "id": "fcd4c3fec733",
-    "title": "低成本自建阿里云函数计算FC+OSS图床",
-    "link": "https://krya.com/post/oss/",
-    "description": "\n\n源码：https://github.com/ezzty/oss-upload\n\n先说三件事：\n\n本文所有 AccessKey、密码、域名、Bucket 名都是占位符，照抄前请替换成你自己的。\n代码是单文件 Node.js（约 380 行），依赖通过 FC 层（Layer） 注入，业务代码零硬编码，全部配置走环境变量。\n走完这篇，你会得到：登录 → 拿 token → 上传 → 返回 Markd",
-    "feed": "krya",
-    "pubDate": "Wed, 14 Oct 2026 01:00:00 GMT",
-    "fetched_at": "2026-10-15T08:02:00.895291"
   }
 ]
